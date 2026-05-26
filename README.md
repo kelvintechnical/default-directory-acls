@@ -1,11 +1,11 @@
 # Lab: Default Directory ACLs — `setfacl -d` and inheritance you can predict
 
-**Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
-**Subjects covered:** Difference between **access ACL** and **default ACL**, `setfacl -d -m` syntax, how defaults clone onto new files vs existing files, pairing defaults with `umask`, verifying with `getfacl` vs `getfacl -d`, inheritance limits you must still teach (execute bit on dirs, cross-filesystem moves)
-**Career arcs covered:** RHCSA (shared project dropboxes), RHCE (template directories in playbooks), SRE (incident handover folders), DevOps (artifact retention roots), AI/MLOps (per-run result directories with uniform ACL templates)
-**Prerequisite:** Labs 47–49
-**Time Estimate:** 30 to 45 minutes
-**Difficulty arc:** Task 1 mkdir baseline · 2–3 first default rows · 4–5 verify child files vs subdirs · 6 capstone project skeleton + cleanup
+- **Series:** linux-ops-mastery — RHCSA Permissions, Special Bits & ACLs
+- **Subjects covered:** Difference between **access ACL** and **default ACL**, `setfacl -d -m` syntax, how defaults clone onto new files vs existing files, pairing defaults with `umask`, verifying with `getfacl` vs `getfacl -d`, inheritance limits you must still teach (execute bit on dirs, cross-filesystem moves)
+- **Career arcs covered:** RHCSA (shared project dropboxes), RHCE (template directories in playbooks), SRE (incident handover folders), DevOps (artifact retention roots), AI/MLOps (per-run result directories with uniform ACL templates)
+- **Prerequisite:** Labs 47–49
+- **Time Estimate:** 30 to 45 minutes
+- **Difficulty arc:** Task 1 mkdir baseline · 2–3 first default rows · 4–5 verify child files vs subdirs · 6 capstone project skeleton + cleanup
 
 ---
 
